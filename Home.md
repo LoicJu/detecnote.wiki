@@ -25,3 +25,5 @@ Dans un premier temps, les partitions seront des partitions simple composées d'
 * Detecter le tempo
 * Detecter les dièses / les bémols
 * Detecter l'armure de la partition
+
+## `validé le 31.03.2020  O.H.`
