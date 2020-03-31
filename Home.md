@@ -6,6 +6,10 @@ Le projet consiste à un logiciel qui permet de detecter les partitions de musiq
 
 Dans un premier temps, les partitions seront des partitions simple composées d'une seul voix (une note à la fois)
 
+## Technologies utilisées
+- OpenCV
+- Python
+
 ## Objectifs principaux
 
 - Faire la différence entre une note blanche et une note noire
